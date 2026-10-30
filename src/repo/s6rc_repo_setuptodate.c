@@ -63,7 +63,7 @@ int s6rc_repo_setuptodate (char const *repo, char const *set, unsigned int flags
       strerr_warnf("invalid symlink: ", dstfn) ;
       return -1 ;
     }
-    snap[repolen + setlen + 53] = 0 ;
+    snap[repolen + setlen + 52] = 0 ;
     if (stat(snap, &stsnap) == -1)
     {
       if (errno == ENOENT) return 0 ;
